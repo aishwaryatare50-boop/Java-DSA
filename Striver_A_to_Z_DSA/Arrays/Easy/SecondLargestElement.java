@@ -44,9 +44,8 @@ public class SecondLargestElement {
     // Time Complexity = O(N)
     public static int optimalApproach(int[] arr) {
         int secondLargest = Integer.MIN_VALUE;
-
         int largest = arr[0];
-        for(int i=0; i<arr.length; i++) {
+        for(int i=1; i<arr.length; i++) {
             if(arr[i] > largest) {
                 secondLargest = largest;
                 largest = arr[i];

@@ -56,8 +56,10 @@ public class RemoveDuplicates {
 
         int n = set.size();
 
-        for(int i=0; i<n; i++) {
+        int i = 0;
+        while(!set.isEmpty()) {
             arr[i] = set.removeFirst();
+            i++;
         }
 
         return n;
@@ -83,18 +85,21 @@ public class RemoveDuplicates {
         Scanner sc = new Scanner(System.in);
 
         
-System.out.print("Enter the size of array : ");
+        System.out.print("Enter the size of array : ");
         int size = sc.nextInt();
 
         int[] arr = new int[size];
         for(int i=0; i<size; i++) {
             arr[i] = sc.nextInt();
         }
+        
         quickSort(arr, 0, size-1);
 
         // brute force approach
         System.out.println("Number of unique elements in array are : " + bruteApproach(arr));
         printArray(arr);
+
+        quickSort(arr, 0, size-1);
 
         // optimal approach
         System.out.println("Number of unique elements in array are : " + optimalApproach(arr));

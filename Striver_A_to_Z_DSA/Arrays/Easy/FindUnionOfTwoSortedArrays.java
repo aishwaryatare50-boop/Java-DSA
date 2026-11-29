@@ -105,16 +105,16 @@ public class FindUnionOfTwoSortedArrays {
 
         while(idx1 < arr1.length) {
             if(temp.isEmpty() || arr1[idx1] != temp.getLast()) {
-                    temp.add(arr1[idx1]);
-                }
-                idx1++;
+                temp.add(arr1[idx1]);
+            }
+            idx1++;
         }
 
         while(idx2 < arr2.length) {
             if(temp.isEmpty() || arr2[idx2] != temp.getLast()) {
-                    temp.add(arr2[idx2]);
-                }
-                idx2++;
+                temp.add(arr2[idx2]);
+            }
+            idx2++;
         }
 
         int[] union = new int[temp.size()];
