@@ -21,6 +21,8 @@ public class CombinationSum {
         combinationSumHelper(candidates, idx + 1, target, list, ans);
     }
 
+    // Time Complexity: O(2^t * k) where t is the target and k is the average length of each combination.
+    // Space Complexity: O(k * x) where k is the average length of each combination and x is the number of combinations. // Ignoring the space used by the recursion stack.
     public static ArrayList<ArrayList<Integer>> combinationSum(int[] candidates, int target) {
         ArrayList<ArrayList<Integer>> ans = new ArrayList<>();
         ArrayList<Integer> list = new ArrayList<>();
