@@ -75,8 +75,8 @@ public class CombinationSum2 {
 
 
     // Approach 3
-    // Time Complexity = 
-    // Space Complexity = 
+    // Time Complexity = O(n * 2^n) where n is the length of the array
+    // Space Complexity = O(N) where N is the length of the array
     public static ArrayList<ArrayList<Integer>> combinationSum2Approach3(int[] candidates, int target) {
         ArrayList<ArrayList<Integer>> ans = new ArrayList<>();
         Arrays.sort(candidates);
