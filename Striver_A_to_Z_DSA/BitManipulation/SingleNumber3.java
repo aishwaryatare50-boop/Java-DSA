@@ -30,7 +30,7 @@ public class SingleNumber3 {
 
     // Optimal Approach
     // Time Complexity = O(n)
-    // Space complexity = O(n)
+    // Space complexity = O(1)
     public static ArrayList<Integer> singleNumberApproach2(int[] arr) {
         long xor = 0;
 
