@@ -50,11 +50,11 @@ public class DivideTwoIntegers {
             numerator = numerator - (denominator << counter);
         }
 
-        if(ans >= Integer.MAX_VALUE && sign) {
+        if(ans > Integer.MAX_VALUE && sign) {
             return Integer.MAX_VALUE;
         }
 
-        if(ans >= Integer.MAX_VALUE && !sign) {
+        if(ans > Integer.MAX_VALUE && !sign) {
             return Integer.MIN_VALUE;
         }
 
