@@ -40,6 +40,8 @@ public class JumpGame1 {
 
             if(currentPossible > maxIndexPossible) {
                 maxIndexPossible = currentPossible;
+
+                if(maxIndexPossible >= nums.length) break;
             } 
         }
 
